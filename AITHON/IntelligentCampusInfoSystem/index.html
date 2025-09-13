@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intelligent Campus Information System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Intelligent Campus Information System</h1>
+        <p>Your AI-powered assistant for all campus queries and services.</p>
+    </header>
+    <main>
+        <div class="chat-container">
+            <div id="chat-window" class="chat-window">
+                <div class="message bot-message">
+                    <strong>Bot:</strong> Hello! I'm your campus assistant. How can I help you today? You can ask about academic schedules, facility timings, campus events, dining services, library resources, or administrative procedures.
+                </div>
+            </div>
+            
+            <div class="input-container">
+                <input type="text" id="user-input" placeholder="Type your query here...">
+                <button id="send-button">Send</button>
+            </div>
+        </div>
+        <div class="info-modules">
+            <h2>Information Modules</h2>
+            <div class="module">
+                <h3>Academic Schedules</h3>
+                <p>View class timetables, exam schedules, and academic calendars.</p>
+                <button onclick="quickQuery('academic schedules')">Ask about Schedules</button>
+            </div>
+            <div class="module">
+                <h3>Facility Timings</h3>
+                <p>Check opening hours for libraries, gyms, labs, and other facilities.</p>
+                <button onclick="quickQuery('facility timings')">Ask about Facilities</button>
+            </div>
+            <div class="module">
+                <h3>Campus Events</h3>
+                <p>Stay updated on upcoming events, workshops, and activities.</p>
+                <button onclick="quickQuery('campus events')">Ask about Events</button>
+            </div>
+            <div class="module">
+                <h3>Dining Services</h3>
+                <p>Information on cafeteria menus, hours, and dietary options.</p>
+                <button onclick="quickQuery('dining services')">Ask about Dining</button>
+            </div>
+            <div class="module">
+                <h3>Library Resources</h3>
+                <p>Access book catalogs, study spaces, and online resources.</p>
+                <button onclick="quickQuery('library resources')">Ask about Library</button>
+            </div>
+            <div class="module">
+                <h3>Administrative Procedures</h3>
+                <p>Guidance on registration, fees, transcripts, and other admin tasks.</p>
+                <button onclick="quickQuery('administrative procedures')">Ask about Admin</button>
+            </div>
+        </div>
+    </main>
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
